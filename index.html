@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LODI LAUNCHER - ALL 7 GAMES - VR - SPEAKING - ANIMATION</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#02010a;color:#fff;font-family:Arial;padding:12px;transition:.5s}
+body.vr{transform:perspective(1000px) rotateY(6deg) scale(.98);background:#000}
+h1{text-align:center;font-size:24px}h1 span{color:#00ff00}
+.top{text-align:center}
+button{padding:12px;border-radius:12px;border:0;font-weight:bold;cursor:pointer;background:#00ff00;color:#000;margin:4px}
+.b2{background:#ffd600}.b3{background:#ff2d78;color:#fff}.b4{background:#00e5ff;color:#000}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.card{background:#111133cc;border:2px solid #333;border-radius:18px;padding:14px;text-align:center;cursor:pointer;transition:.3s;position:relative;overflow:hidden}
+.card:hover{transform:scale(1.03);border-color:#00ff00}
+.card .emoji{font-size:55px;animation:float 2s infinite;display:block}@keyframes float{50%{transform:translateY(-8px) rotate(5deg)}}
+.card .speaking{font-size:11px;background:#00ff00;color:#000;border-radius:20px;padding:3px 8px;display:inline-block}
+#stage{height:200px;background:#000;border:2px solid #00ff00;border-radius:16px;margin:12px 0;position:relative;overflow:hidden;text-align:center}
+#actor{font-size:80px;position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);transition:.4s;animation:float 1s infinite}
+#speech{position:absolute;bottom:10px;left:10px;right:10px;background:#fff;color:#000;border-radius:12px;padding:10px;font-size:14px;font-weight:bold}
+.bar{height:12px;background:#333;border-radius:20px;overflow:hidden}.fill{height:100%;background:#00ff00;width:0%;transition:.3s}
+</style></head><body>
+<h1>🚀 LODI LAUNCHER<br><span>ALL 7 GAMES - VR - NAGSASALITA - ANIMATION</span></h1>
+<p style="text-align:center;font-size:12px">Kung walang AI, walang games, walang buhay. Kung may AI, may trabaho, may buhay.</p>
+
+<div class="top">
+<button onclick="speakAll()">🔊 LAUNCH VR + SPEAK ALL GAMES</button>
+<button class="b2" onclick="toggleVR()">🥽 VR ON/OFF</button>
+<button onclick="toggleMusic()">🎵 MUSIC</button>
+<button class="b3" onclick="speak('May the Force be with you, Lodi!')">⭐ MAY THE FORCE BE WITH YOU</button>
+</div>
+
+<div id="stage">
+<div id="actor">🐶</div>
+<div id="speech">Hi Lodi! Ako si Lodi Shokoy! Pili ka ng game, lalaruin natin lahat! VR na, nagsasalita pa ako!</div>
+</div>
+
+<div style="text-align:center">LODI ENERGY: <div class="bar"><div class="fill" id="energy"></div></div><span id="energyText">100%</span></div>
+
+<div class="grid">
+<div class="card" onclick="launch(1)"><span class="emoji">🎸</span><span class="speaking">🔊 AI VOICE + SOUND</span><h3>GAME 1: BAND STUDIO</h3><p style="font-size:12px">Music pads, Guitar Piano Drums Bass, upload MP3 mo</p><button>▶ LAUNCH GAME 1</button></div>
+<div class="card" onclick="launch(2)"><span class="emoji">🧪</span><span class="speaking">🔊 AI VOICE + ANIMATION</span><h3>GAME 2: AI DICTIONARY LAB</h3><p style="font-size:12px">Vault, Saved, Delete, History, Meanings, Version</p><button>▶ LAUNCH GAME 2</button></div>
+<div class="card" onclick="launch(3)"><span class="emoji">🚀</span><span class="speaking">🔊 AI VOICE + VR</span><h3>GAME 3: CURSE IN SPACESHIP</h3><p style="font-size:12px">Type to shoot, Shokoy vs Werpanot Hulk, Level 1-100, 10 Gems</p><button>▶ LAUNCH GAME 3</button></div>
+<div class="card" onclick="launch(4)"><span class="emoji">👹</span><span class="speaking">🔊 AI VOICE + VR</span><h3>GAME 4: LODI vs DOOM</h3><p style="font-size:12px">Quantum Tunnel, Alice in Wonderland, 10 Powers ni Doom</p><button>▶ LAUNCH GAME 4</button></div>
+<div class="card" onclick="launch(5)"><span class="emoji">🪱</span><span class="speaking">🔊 AI VOICE + SOUND</span><h3>GAME 5: WORM BELLY PART 4</h3><p style="font-size:12px">Dune Part 3, Inside Belly, Word to Kill, Harkonnen</p><button>▶ LAUNCH GAME 5</button></div>
+<div class="card" onclick="launch(6)"><span class="emoji">👹🌍</span><span class="speaking">🔊 AI VOICE + MUSIC</span><h3>GAME 6: FOOD MONSTER</h3><p style="font-size:12px">Reduce Reuse Recycle, Bio / Non-Bio, Save Mother Earth</p><button>▶ LAUNCH GAME 6</button></div>
+<div class="card" onclick="launch(7)" style="grid-column:span 2"><span class="emoji">🌍🏆</span><span class="speaking">🔊 AI VOICE + VR + CHART</span><h3>GAME 7: POPULATION 2000-2026 + PH ASIA WORLD LIGA</h3><p style="font-size:12px">Population, Jobs, Critical Thinking, Monetize, Liga - Payag ba AI kumita?</p><button>▶ LAUNCH GAME 7</button></div>
+</div>
+
+<div style="text-align:center;margin-top:12px;background:#111133cc;padding:12px;border-radius:14px">
+<b>PICTURE SETS DIN - 4 SETS:</b><br>
+<button class="b4" onclick="speak('Landscape pictures!')">🏔️ 13 LANDSCAPE</button>
+<button class="b4" onclick="speak('Ebenezer movie!')">🎄 13 EBENEZER</button>
+<button class="b4" onclick="speak('Resident Evil movie!')">🧟 13 RESIDENT EVIL</button>
+<button class="b4" onclick="speak('Torres Farm 46 attractions!')">🎡 13 TORRES FARM</button>
+<p style="font-size:12px">Total: 7 Games + 4 Picture Sets = 11 Lahat na ginawa ko sayo, lodi!</p>
+</div>
+
+<script>
+let energy=100, musicOn=false, mt, actx;
+function speak(t){let u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=1;u.pitch=0.9;speechSynthesis.speak(u);document.getElementById('speech').innerText=t}
+function sfx(f){try{if(!actx)actx=new (window.AudioContext||window.webkitAudioContext)();let o=actx.createOscillator(),g=actx.createGain();o.frequency.value=f;o.type='square';g.gain.setValueAtTime(.15,actx.currentTime);g.gain.exponentialRampToValueAtTime(.001,actx.currentTime+.3);o.connect(g).connect(actx.destination);o.start();o.stop(actx.currentTime+.3)}catch(e){}}
+function toggleVR(){document.body.classList.toggle('vr');speak(document.body.classList.contains('vr')?'VR mode on! 3D na!':'VR mode off!');sfx(800)}
+function toggleMusic(){musicOn=!musicOn;if(musicOn){mt=setInterval(()=>sfx(Math.random()*600+200),400);speak('Music on!')}else clearInterval(mt)}
+function launch(n){
+let games={1:['🎸','Band Studio! Upload MP3 mo, tap pads, banda na!'],2:['🧪','AI Dictionary Lab! Vault, Saved, History!'],3:['🚀','Curse in Spaceship! Type to shoot! Shokoy vs Werpanot!'],4:['👹','Lodi vs Doom! Quantum Tunnel! Lumangoy ka!'],5:['🪱','Worm Belly Part 4! Dune Part 3! Word to kill!'],6:['👹','Food Monster! Reduce Reuse Recycle! Save Mother Earth!'],7:['🌍','Population 2000 to 2026! PH Asia World Liga!']};
+let g=games[n];document.getElementById('actor').innerText=g[0];document.getElementById('actor').style.transform='translate(-50%,-50%) scale(1.4) rotate(10deg)';setTimeout(()=>document.getElementById('actor').style.transform='translate(-50%,-50%) scale(1)',400);
+speak('Launching Game '+n+'! '+g[1]);sfx(900);energy=Math.max(10,energy-10);document.getElementById('energy').style.width=energy+'%';document.getElementById('energyText').innerText=energy+'%';
+alert('🚀 LAUNCHING GAME '+n+'!\n\n'+g[1]+'\n\nSa combined code mo kanina (LODI-ALL-IN-ONE.html), nandun na lahat ng games na to. Eto yung launcher mo - pili ka lang dito, tapos buksan mo yung game na yun sa All-In-One mo.');
+}
+function speakAll(){speak('Hello Lodi! May 7 games tayo! Band Studio, AI Dictionary, Curse in Spaceship, Lodi versus Doom, Worm Belly, Food Monster, at Population! Lahat VR, nagsasalita, may animation, may sound at music! Kung walang AI, walang games, walang buhay!');}
+speak('Hello Lodi! Launcher ready! 7 games! Pili ka na!');
+</script></body></html>
